@@ -1,0 +1,8 @@
+# Genererade rapporter och säkerhetskopior
+/reports/
+/backups/
+# Lokala hemligheter (använd aldrig riktiga uppgifter i övningsmiljön)
+.env
+.env.*
+*.pem
+*.key

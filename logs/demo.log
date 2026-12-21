@@ -1,0 +1,6 @@
+2026-12-20 07:00:00 INFO Database started
+2026-12-20 07:02:00 WARNING Slow query detected
+2026-12-20 07:05:00 ERROR Connection timeout
+2026-12-20 07:06:00 INFO Previous ERROR investigated
+2026-12-20 07:10:00 ERROR Backup failed
+2026-12-20 07:12:00 INFO Connection closed
