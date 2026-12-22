@@ -40,3 +40,13 @@ echo "Analys klar för: $logfile"
 echo "Antal hittade fel: $error_count"
 echo "Rapport skapad: $report_file"
 echo "Rapport sparad i: $reports_dir"
+
+max_reports=30
+
+# Hittar alla errors_*.txt, sorterar nyast först (ls -t) och väljer ut rad 31 och framåt (tail -n +31)
+old_reports=$(ls -1t "$reports_dir"/errors_*.txt 2>/dev/null | tail -n +$((max_reports + 1)))
+
+if [[ -n "$old_reports" ]]; then
+	echo "$old_reports" | xargs rm -f
+	echo "Rensade gamla rapporter (max $max_reports sparade)."
+fi
