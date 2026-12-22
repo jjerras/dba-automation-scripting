@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
 
 logfile="${1:-logs/database.log}"
-reports_dir="reports"
+reports_dir="reports/00_log-analyzer"
 
 basename=$(basename "$logfile" .log)
-report_file="$reports_dir/errors_${basename}.txt"
+timestamp=$(date '+%Y-%m-%d_%H-%M-%S')
+report_file="$reports_dir/errors_${basename}_${timestamp}.txt"
 
 if [[ ! -f "$logfile" || ! -r "$logfile" ]]; then
 	echo "FEL: Loggfilen '$logfile' saknas eller saknar läsrättigheter." >&2
