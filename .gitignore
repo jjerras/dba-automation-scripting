@@ -6,3 +6,5 @@
 .env.*
 *.pem
 *.key
+# Eget arbetsmaterial och utkast
+/00_slask/

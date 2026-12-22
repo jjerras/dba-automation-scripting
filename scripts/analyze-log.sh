@@ -1,6 +1,6 @@
-#!/user/bin/env bash
+#!/usr/bin/env bash
 
-mkdir -p reports
+mkdir -p /reports
 grep -E '^[0-9-]+ [0-9:]+ ERROR ' \
-	logs/database.log > reports/errors.txt
+	logs/database.log > /reports/errors.txt
 echo 'log: errors.txt created'
