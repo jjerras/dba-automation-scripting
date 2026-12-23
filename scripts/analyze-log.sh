@@ -4,7 +4,7 @@ logfile="${1:-logs/database.log}"
 reports_dir="reports/00_log-analyzer"
 
 basename=$(basename "$logfile" .log)
-timestamp=$(date '+%Y-%m-%d_%H-%M-%S')
+timestamp=$(date '+%Y-%m-%d_%H.%M.%S')
 report_file="$reports_dir/errors_${basename}_${timestamp}.txt"
 
 if [[ ! -f "$logfile" || ! -r "$logfile" ]]; then
